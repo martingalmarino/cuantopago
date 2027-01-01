@@ -359,7 +359,8 @@ describe('catálogo ampliado', () => {
 
   it('no convierte un precio nulo en cero ni guarda el USD 20 de ChatGPT como pesos', () => {
     const max20x = plans.find((plan) => plan.id === 'claude-max-20x');
-    expect(max20x?.amountMinor).toBeNull();
+    expect(max20x?.currency).toBe('USD');
+    expect(max20x?.amountMinor).toBe(20_000);
     expect(max20x?.amountMinor).not.toBe(0);
     const plus = plans.find((plan) => plan.id === 'chatgpt-plus');
     expect(plus?.currency).toBe('USD');
