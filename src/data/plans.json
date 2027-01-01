@@ -606,7 +606,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.spotify.com/ar/premium/",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -637,7 +637,7 @@
       "eligibility": "Dos personas que conviven"
     },
     "sourceUrl": "https://www.spotify.com/ar/premium/",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -668,7 +668,7 @@
       "eligibility": "Hasta 6 personas que conviven"
     },
     "sourceUrl": "https://www.spotify.com/ar/premium/",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -699,7 +699,7 @@
       "eligibility": "Estudiantes mayores de 18 con matrícula acreditada, hasta 4 años"
     },
     "sourceUrl": "https://www.spotify.com/ar/premium/",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -2110,7 +2110,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.mercadolibre.com.ar/melimas",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -2144,7 +2144,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.mercadolibre.com.ar/melimas",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -3030,13 +3030,18 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.microsoft.com/es-ar/microsoft-365/buy/compare-all-microsoft-365-products",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
-    "notes": "",
+    "notes": "Precio de lista ARS 3.699/mes en microsoft.com/es-ar. Impuestos no aclarados.",
     "selectable": true,
-    "promotion": null,
+    "promotion": {
+      "amountMinor": 249900,
+      "currency": "ARS",
+      "durationCycles": 1,
+      "note": "Oferta por tiempo limitado: $ 2.499 el primer mes. No se aplica sola. Después rige el precio de lista."
+    },
     "entitlements": [
       {
         "serviceId": "onedrive",
@@ -3075,13 +3080,18 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.microsoft.com/es-ar/microsoft-365/buy/compare-all-microsoft-365-products",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
-    "notes": "",
+    "notes": "Precio de lista ARS 37.199/año en microsoft.com/es-ar. Impuestos no aclarados.",
     "selectable": true,
-    "promotion": null,
+    "promotion": {
+      "amountMinor": 2559900,
+      "currency": "ARS",
+      "durationCycles": 1,
+      "note": "Oferta por tiempo limitado: $ 25.599 el primer año. No se aplica sola. Después rige el precio de lista."
+    },
     "entitlements": [
       {
         "serviceId": "onedrive",
@@ -3120,11 +3130,11 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.microsoft.com/es-ar/microsoft-365/buy/compare-all-microsoft-365-products",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
-    "notes": "",
+    "notes": "Precio de lista ARS 4.599/mes en microsoft.com/es-ar. Impuestos no aclarados.",
     "selectable": true,
     "promotion": null,
     "entitlements": [
@@ -3165,11 +3175,11 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.microsoft.com/es-ar/microsoft-365/buy/compare-all-microsoft-365-products",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
-    "notes": "",
+    "notes": "Precio de lista ARS 45.999/año en microsoft.com/es-ar. Impuestos no aclarados.",
     "selectable": true,
     "promotion": null,
     "entitlements": [
@@ -3210,13 +3220,18 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.microsoft.com/es-ar/microsoft-365/buy/compare-all-microsoft-365-products",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
-    "notes": "",
+    "notes": "Precio de lista ARS 16.899/mes en microsoft.com/es-ar. Impuestos no aclarados.",
     "selectable": true,
-    "promotion": null,
+    "promotion": {
+      "amountMinor": 1149900,
+      "currency": "ARS",
+      "durationCycles": 1,
+      "note": "Oferta por tiempo limitado: $ 11.499 el primer mes. No se aplica sola. Después rige el precio de lista."
+    },
     "entitlements": [
       {
         "serviceId": "copilot",
@@ -3255,13 +3270,18 @@
       "eligibility": null
     },
     "sourceUrl": "https://www.microsoft.com/es-ar/microsoft-365/buy/compare-all-microsoft-365-products",
-    "verifiedAt": "2026-10-08",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
-    "notes": "",
+    "notes": "Precio de lista ARS 168.999/año en microsoft.com/es-ar. Impuestos no aclarados.",
     "selectable": true,
-    "promotion": null,
+    "promotion": {
+      "amountMinor": 11489900,
+      "currency": "ARS",
+      "durationCycles": 1,
+      "note": "Oferta por tiempo limitado: $ 114.899 el primer año. No se aplica sola. Después rige el precio de lista."
+    },
     "entitlements": [
       {
         "serviceId": "copilot",
@@ -3456,7 +3476,7 @@
       "eligibility": "Precio por usuario"
     },
     "sourceUrl": "https://www.notion.com/es/pricing",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -3528,7 +3548,7 @@
       "eligibility": "Precio por usuario"
     },
     "sourceUrl": "https://www.notion.com/es/pricing",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -5781,7 +5801,7 @@
     "billingPeriodMonths": 1,
     "billingIntervalDays": null,
     "currency": "USD",
-    "amountMinor": 600,
+    "amountMinor": 800,
     "taxInclusion": "unknown",
     "otherChargesNoted": false,
     "taxRuleIds": [
@@ -5797,12 +5817,12 @@
       "memberLimit": 1,
       "eligibility": null
     },
-    "sourceUrl": "https://chatgpt.com/es-419/pricing/",
-    "verifiedAt": "2026-10-11",
+    "sourceUrl": "https://chatgpt.com/pricing",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
-    "notes": "Más mensajes, cargas, imágenes, chats de voz y memoria que el plan gratis. Puede incluir anuncios. La página publica el precio en dólares y no aclara impuestos.",
+    "notes": "Más mensajes, cargas, imágenes, chats de voz y memoria que el plan gratis. Puede incluir anuncios. Precio oficial USD 8/mes en chatgpt.com/pricing (2027-01). La página no aclara impuestos.",
     "selectable": true,
     "promotion": null,
     "entitlements": [],
@@ -5834,7 +5854,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://chatgpt.com/es-419/pricing/",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -5870,7 +5890,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://chatgpt.com/es-419/pricing/",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -5906,7 +5926,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://chatgpt.com/es-419/pricing/",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -5942,7 +5962,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://chatgpt.com/es-419/pricing/",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -5979,7 +5999,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://claude.com/es/pricing",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -6016,7 +6036,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://claude.com/es/pricing",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -6053,7 +6073,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://claude.com/es/pricing",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -6071,11 +6091,14 @@
     "name": "Max 20x",
     "billingPeriodMonths": 1,
     "billingIntervalDays": null,
-    "currency": null,
-    "amountMinor": null,
-    "taxInclusion": "unknown",
+    "currency": "USD",
+    "amountMinor": 20000,
+    "taxInclusion": "excluded",
     "otherChargesNoted": false,
-    "taxRuleIds": [],
+    "taxRuleIds": [
+      "ar-iva-digital-21",
+      "ar-percepcion-rg5617"
+    ],
     "channel": "web-direct",
     "features": {
       "ads": null,
@@ -6086,13 +6109,13 @@
       "memberLimit": 1,
       "eligibility": null
     },
-    "sourceUrl": "https://claude.com/es/pricing",
-    "verifiedAt": "2026-10-11",
+    "sourceUrl": "https://claude.com/pricing",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
-    "notes": "Precio sin publicar. La página dice que Max cuesta desde USD 100 y no muestra el importe de 20x. Incluye USD 200 por mes en créditos de API.",
-    "selectable": false,
+    "notes": "USD 200/mes publicado en claude.com/pricing (tier superior a Max 5x / Ultra en la tabla). Incluye créditos de API mensuales. Precio sin impuestos.",
+    "selectable": true,
     "promotion": null,
     "entitlements": [],
     "choiceSlots": 0,
@@ -6913,7 +6936,7 @@
       "eligibility": "Precio por usuario"
     },
     "sourceUrl": "https://github.com/pricing",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -6949,7 +6972,7 @@
       "eligibility": "Precio por usuario"
     },
     "sourceUrl": "https://github.com/pricing",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -6985,7 +7008,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://github.com/features/copilot/plans",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -7021,7 +7044,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://github.com/features/copilot/plans",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -7057,7 +7080,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://github.com/features/copilot/plans",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,
@@ -7094,7 +7117,7 @@
       "eligibility": null
     },
     "sourceUrl": "https://vercel.com/pricing",
-    "verifiedAt": "2026-10-11",
+    "verifiedAt": "2027-01-01",
     "effectiveFrom": null,
     "effectiveTo": null,
     "retired": false,

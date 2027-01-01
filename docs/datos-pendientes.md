@@ -1,5 +1,7 @@
 # Datos sin cerrar
 
+Revisión bimestral del **2027-01-01**: ver `docs/revision-bimestral-2027-01.md` (precios cambiados, normas reconfirmadas y lista de no verificados). Lo anterior del 8 de octubre de 2026 sigue como contexto histórico salvo lo actualizado en esa revisión.
+
 Verificación del 8 de octubre de 2026. Lo que no figura acá sí quedó en `src/data/` con fuente y fecha.
 
 - Disney+: los tres planes mensuales tienen precio final observado el 2026-10-11. El semestral (16% de ahorro sobre el mensual) y el anual no publican monto, así que no se cargaron.
@@ -25,7 +27,7 @@ Verificación del 8 de octubre de 2026. Lo que no figura acá sí quedó en `src
 - Canva Pro y Negocios tienen precio mensual y anual en pesos, leídos sin sesión el 2026-10-11. Una captura enviada el mismo día mostró 9.300 y 13.500 por mes; se usó lo que muestra la página sin sesión. No aclara impuestos. Los planes diarios y semanales no tienen monto.
 - Adobe: diez planes individuales leídos el 2026-10-11, mensuales con compromiso anual y sujetos a impuestos. Quedan afuera Acrobat, Firefly, Substance 3D, empresas, estudiantes y las promos del primer año. Express Prémium no aclara si el compromiso es anual.
 - ChatGPT Go, Plus y Pro (niveles 100, 200 y 500) tienen precio en dólares, leído el 2026-10-11. La página no aclara impuestos. El almacenamiento de Pro 200 y Pro 500 no está publicado.
-- Claude Pro (mensual y anual) y Max 5x tienen precio en dólares, más impuestos, leído el 2026-10-11. Max 20x queda sin importe: la página solo dice "desde $100".
+- Claude Pro (mensual y anual) y Max 5x tienen precio en dólares, más impuestos (reconfirmados 2027-01-01). Max 20x pasó a USD 200/mes publicado en claude.com/pricing en la revisión de enero 2027.
 - Perplexity Pro (USD 17) y Max (USD 167) son equivalentes mensuales con facturación anual, leídos el 2026-10-11. Falta el total anual y el precio pagando mes a mes. Education Pro (USD 10) sale de la ayuda oficial. No aclara impuestos.
 - Gemini (Google AI Plus, Pro, Ultra 5x y Ultra 20x) tiene precio en dólares para Argentina, leído el 2026-10-11. La página no aclara impuestos. No está confirmado que YouTube Premium individual de Ultra se active en Argentina.
 - Hosting / Cloud (2026-10-11): GitHub Team y Enterprise son por usuario y Copilot va en el mismo servicio; la página no aclara impuestos. Vercel Pro y Supabase Pro y Team no incluyen impuestos y se cobra aparte el uso extra, que no se estima.

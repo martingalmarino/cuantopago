@@ -2,8 +2,8 @@
   "metadata": {
     "source": "Resolución General AFIP 5677/2025",
     "sourceUrl": "https://www.afip.gob.ar/regimen-devolucion-percepciones/percepcion/exclusiones.asp",
-    "verifiedAt": "2026-11-02",
-    "note": "Exclusiones del Artículo 6 de la RG 5617/2024 para compras en el exterior. Solo incluye plataformas de videojuegos verificadas en la nómina oficial de AFIP. Roblox no figura en NOMINA-PRESTADORES-RG-5677.txt al 2026-11-02."
+    "verifiedAt": "2027-01-01",
+    "note": "Exclusiones del Artículo 6 / inciso f) art. 2 de la RG 5617 (Anexo RG 5677/2025) para compras en el exterior. Solo incluye plataformas de videojuegos verificadas en NOMINA-PRESTADORES-RG-5677.txt de ARCA/AFIP. Roblox no figura en la nómina al 2027-01-01. Fuente: https://www.afip.gob.ar/regimen-devolucion-percepciones/documentos/NOMINA-PRESTADORES-RG-5677.zip"
   },
   "excludedServiceIds": [
     "steam",
